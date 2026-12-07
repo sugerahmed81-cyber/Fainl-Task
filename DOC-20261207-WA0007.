@@ -1,0 +1,18 @@
+// زر رسالة الترحيب
+const welcomeBtn = document.getElementById("welcomeBtn");
+const welcomeMessage = document.getElementById("welcomeMessage");
+
+welcomeBtn.addEventListener("click", function () {
+  welcomeMessage.textContent = "👋 أهلاً وسهلاً بك في صفحتي البحثية! أنا أحمد حسن عبد المجيد عبد المجيد، أتمنى لك قراءة ممتعة.";
+  welcomeMessage.style.display = "block";
+});
+
+// زر تغيير الوضع (فاتح / داكن)
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", function () {
+  document.body.classList.toggle("dark");
+  themeBtn.textContent = document.body.classList.contains("dark")
+    ? "☀️ الوضع الفاتح"
+    : "🌙 الوضع الداكن";
+});
